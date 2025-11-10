@@ -28,11 +28,6 @@
 
 ---
 
-## 📈 Статистика
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nikita-nikerov&show_icons=true&theme=graywhite)
-
----
-
 ## 📫 Контакты
 - **Email:** [nikita_nikerov07@mail.ru](mailto:nikita_nikerov07@mail.ru)  
 - **Telegram:** [@pipipijjjsj](https://t.me/pipipijjjsj)
